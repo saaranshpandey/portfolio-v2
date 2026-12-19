@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#1f6f43"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2">
+    <rect x="20" y="30" width="160" height="104"/>
+    <line x1="100" y1="30" x2="100" y2="134"/>
+    <circle cx="100" cy="82" r="16"/>
+    <rect x="20" y="60" width="24" height="44"/>
+    <rect x="156" y="60" width="24" height="44"/>
+  </g>
+  <circle cx="122" cy="72" r="5" fill="#ffffff"/>
+  <!-- possession timeline: home / away / dead ball -->
+  <g>
+    <rect x="20" y="152" width="46" height="16" fill="#3b82f6"/>
+    <rect x="66" y="152" width="10" height="16" fill="#9ca3af"/>
+    <rect x="76" y="152" width="38" height="16" fill="#ef4444"/>
+    <rect x="114" y="152" width="30" height="16" fill="#3b82f6"/>
+    <rect x="144" y="152" width="8" height="16" fill="#9ca3af"/>
+    <rect x="152" y="152" width="28" height="16" fill="#ef4444"/>
+  </g>
+</svg>

@@ -630,9 +630,9 @@ article .icon {
 
 /* Ensure all project tiles have consistent dimensions */
 #projects .details-container {
-  height: 400px;
-  min-height: 400px;
-  max-height: 400px;
+  height: 470px;
+  min-height: 470px;
+  max-height: 470px; /* room for the one-line result under each title */
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -996,4 +996,23 @@ footer p {
 .older-projects summary:hover {
   background: rgb(53, 53, 53);
   color: white;
+}
+
+/* One-line result under each project title */
+.project-desc {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #444;
+  text-align: center;
+  margin: -0.5rem 0 0.75rem;
+}
+
+/* Single accent color: change --accent to restyle every accent at once */
+:root {
+  --accent: #c8102e;
+}
+
+.section__text__p1,
+.section__text__p2 {
+  color: var(--accent);
 }
