@@ -209,6 +209,18 @@ section {
   margin-bottom: 1rem;
 }
 
+/* One-line pitch under the hero title. Medium weight so it sits below the
+   title in the hierarchy; .section__text p would otherwise make it bold. */
+.section__text .hero-tagline {
+  font-weight: 500;
+  max-width: 28rem;
+  margin: -0.5rem auto 1.5rem;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: rgb(85, 85, 85);
+}
+
 .title {
   font-size: 3rem;
   text-align: center;
