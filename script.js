@@ -5,3 +5,8 @@ function toggleMenu() {
     icon.classList.toggle("open");
   }
 
+// Show the back-to-top button once the visitor scrolls past the first screen
+const backToTop = document.getElementById("back-to-top");
+window.addEventListener("scroll", () => {
+  backToTop.classList.toggle("show", window.scrollY > window.innerHeight * 0.8);
+});
