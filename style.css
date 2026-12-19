@@ -222,6 +222,26 @@ section {
   height: 2rem;
 }
 
+/* Social icons: gray at rest, brand color plus a small lift on hover */
+#socials-container .icon {
+  filter: invert(45%); /* black PNG to gray #737373 */
+  transition: filter 300ms ease, transform 300ms ease;
+}
+
+#socials-container .icon:hover {
+  transform: translateY(-2px);
+}
+
+/* Turns the black PNG into LinkedIn blue #0A66C2 */
+#socials-container .icon[src*="linkedin"]:hover {
+  filter: invert(28%) sepia(65%) saturate(1846%) hue-rotate(192deg) brightness(96%) contrast(99%);
+}
+
+/* GitHub's brand color is black: the PNG's own color */
+#socials-container .icon[src*="github"]:hover {
+  filter: invert(0%);
+}
+
 /* BUTTONS */
 
 .btn-container {
@@ -408,6 +428,20 @@ section {
   height: 200px;
   object-fit: contain;
   border-radius: 1rem;
+}
+
+/* Room for the one-line description under each role */
+#experience .details-container {
+  height: auto;
+  min-height: 560px;
+  max-height: none;
+}
+
+.experience-desc {
+  font-size: 0.95rem;
+  color: #444;
+  text-align: center;
+  margin: 0.25rem 0 1rem;
 }
 
 /* LIT's logo is white, so it needs a dark backdrop on the light cards */
@@ -792,10 +826,19 @@ footer p {
   margin-top: 10px;
 }
 
+/* About cards: center content vertically so neither card looks top-heavy */
+#about .details-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
 .course-info {
-  font-size: 10px;
+  font-size: 0.85rem;
+  line-height: 1.5;
   color: #666; /* Lighter color to distinguish */
-  font-style: italic;
+  margin-bottom: 0.5rem;
 }
 
 .details-container {
@@ -830,8 +873,8 @@ footer p {
 }
 
 
-/* Change color for Ongoing */
-.research-container .details-container[data-status="Ongoing"]::before {
+/* Change color for In Prep */
+.research-container .details-container[data-status="In Prep"]::before {
   background-color: orange;
 }
 
@@ -920,3 +963,37 @@ footer p {
   opacity: 0;
 }
 
+
+/* Older projects: collapsed by default, expanded in place */
+.older-projects {
+  width: 100%;
+  text-align: center;
+}
+
+.older-projects summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+  border: rgb(53, 53, 53) 0.1rem solid;
+  border-radius: 2rem;
+  transition: all 300ms ease;
+}
+
+.older-projects summary::-webkit-details-marker {
+  display: none;
+}
+
+.older-projects summary::after {
+  content: "Show older projects";
+}
+
+.older-projects[open] summary::after {
+  content: "Hide older projects";
+}
+
+.older-projects summary:hover {
+  background: rgb(53, 53, 53);
+  color: white;
+}
