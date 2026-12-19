@@ -410,6 +410,13 @@ section {
   border-radius: 1rem;
 }
 
+/* LIT's logo is white, so it needs a dark backdrop on the light cards */
+#experience .article-container img[src*="lit-logo"] {
+  background: #1f2e5e;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
 #experience .experience-sub-title {
   margin: 0.5rem 0;
   font-size: 1.5rem;
