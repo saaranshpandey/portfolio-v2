@@ -234,34 +234,10 @@ section {
   transition: filter 300ms ease, transform 300ms ease;
 }
 
-#socials-container .icon:hover {
-  transform: translateY(-2px);
-}
-
-/* Turns the black PNG into LinkedIn blue #0A66C2 */
-#socials-container .icon[src*="linkedin"]:hover {
-  filter: invert(28%) sepia(65%) saturate(1846%) hue-rotate(192deg) brightness(96%) contrast(99%);
-}
-
-/* GitHub's brand color is black: the PNG's own color */
-#socials-container .icon[src*="github"]:hover {
-  filter: invert(0%);
-}
-
 /* Contact icons: gray at rest, brand color when the item is hovered */
 .contact-info-container .contact-icon {
   filter: invert(45%);
   transition: filter 300ms ease;
-}
-
-/* LinkedIn blue #0A66C2 */
-.contact-info-container:hover .contact-icon[src*="linkedin"] {
-  filter: invert(28%) sepia(65%) saturate(1846%) hue-rotate(192deg) brightness(96%) contrast(99%);
-}
-
-/* Gmail red #EA4335 */
-.contact-info-container:hover .contact-icon[src*="email"] {
-  filter: invert(27%) sepia(53%) saturate(688%) hue-rotate(316deg) brightness(140%) contrast(130%);
 }
 
 /* BUTTONS */
@@ -809,13 +785,11 @@ footer p {
 
 /* EXTRA FOR EXPERIENCE AND RESEARCH */
 
-
 .company-logo {
   border-radius: 2rem;
   width: 90%;
   height: 90%;
 }
-
 
 /* NEW */
 
@@ -868,7 +842,6 @@ footer p {
   overflow: hidden; /* Prevents any content spill */
 }
 
-
 .research-container {
   display: flex;
   justify-content: center;
@@ -894,7 +867,6 @@ footer p {
   z-index: 10;
 }
 
-
 /* Change color for In Prep */
 .research-container .details-container[data-status="In Prep"]::before {
   background-color: orange;
@@ -918,7 +890,6 @@ footer p {
   font-size: 0.9rem;
   font-weight: 500;
 }
-
 
 .leetcode-link-container {
   display: flex;
@@ -984,7 +955,6 @@ footer p {
 .unavailable-btn:hover span {
   opacity: 0;
 }
-
 
 /* Older projects: collapsed by default, expanded in place */
 .older-projects {
@@ -1066,6 +1036,39 @@ footer p {
   transform: none;
 }
 
-#back-to-top:hover {
+/* Hover colors only on devices with a real pointer. On touch screens a tap
+   leaves :hover stuck on until the next tap elsewhere. */
+@media (hover: hover) {
+  #socials-container .icon:hover {
+    transform: translateY(-2px);
+  }
+
+  /* Turns the black PNG into LinkedIn blue #0A66C2 */
+  #socials-container .icon[src*="linkedin"]:hover {
+    filter: invert(28%) sepia(65%) saturate(1846%) hue-rotate(192deg) brightness(96%) contrast(99%);
+  }
+
+  /* GitHub's brand color is black: the PNG's own color */
+  #socials-container .icon[src*="github"]:hover {
+    filter: invert(0%);
+  }
+
+  /* LinkedIn blue #0A66C2 */
+  .contact-info-container:hover .contact-icon[src*="linkedin"] {
+    filter: invert(28%) sepia(65%) saturate(1846%) hue-rotate(192deg) brightness(96%) contrast(99%);
+  }
+
+  /* Gmail red #EA4335 */
+  .contact-info-container:hover .contact-icon[src*="email"] {
+    filter: invert(27%) sepia(53%) saturate(688%) hue-rotate(316deg) brightness(140%) contrast(130%);
+  }
+
+  #back-to-top:hover {
+    background: var(--accent);
+  }
+}
+
+/* Touch screens: flash the accent only while the button is pressed */
+#back-to-top:active {
   background: var(--accent);
 }

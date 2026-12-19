@@ -10,3 +10,6 @@ const backToTop = document.getElementById("back-to-top");
 window.addEventListener("scroll", () => {
   backToTop.classList.toggle("show", window.scrollY > window.innerHeight * 0.8);
 });
+
+// iOS Safari only applies :active (the tap flash) when a touch listener exists
+document.addEventListener("touchstart", () => {}, { passive: true });
