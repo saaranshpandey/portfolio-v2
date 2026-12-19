@@ -685,7 +685,7 @@ article .icon {
 .details-container[data-status]::before {
   content: attr(data-status);
   position: absolute;
-  top: 10px;
+  top: 25px; /* centers the ribbon on the card's corner diagonal */
   left: -40px;
   background-color: #28a745;
   color: white;
@@ -814,7 +814,7 @@ footer p {
 .research-container .details-container[data-status]::before {
   content: attr(data-status);
   position: absolute;
-  top: 10px;
+  top: 25px; /* centers the ribbon on the card's corner diagonal */
   left: -40px; /* Adjust for better positioning */
   background-color: red;
   color: white;
@@ -826,6 +826,7 @@ footer p {
   text-align: center;
   box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
   white-space: nowrap; /* Prevents text from breaking */
+  z-index: 10;
 }
 
 
